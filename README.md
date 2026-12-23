@@ -17,11 +17,6 @@
 - **[Events System](https://github.com/COS301-SE-2024/Events-System)**: event platform built for Entelect by a five-person team. I worked on the back end, DevOps and testing
 - **[Digital History](https://github.com/SageBoots/Research-Project)**: my Honours research. A Java tool that predicts what old Commodore 64 BASIC programs do by measuring their code style
 
-## 📄 My CV:
-
-[![View my CV](https://img.shields.io/badge/View_my_CV-4285F4?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1adch8DKRWMbdX8t4fzzQFLV7zf6-A3Em/view?usp=drive_link)
-[![Email me](https://img.shields.io/badge/Email_me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&fs=1&to=bckgopodithate@gmail.com)
-
 ## 🌐 Socials:
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/boloka-kgopodithate-1772872a5)
